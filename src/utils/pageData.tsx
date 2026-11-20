@@ -317,7 +317,7 @@ export const pageData = {
     links: [
       {
         label: "DOWNLOAD BROCHURE",
-        href: `/Naturoville-Wellness-Resort-Brochure.pdf`,
+        href: `/Naturoville-Brochure.pdf`,
       },
     ],
     wellnessCta: {
@@ -329,7 +329,7 @@ export const pageData = {
   links: [
     {
       label: "DOWNLOAD BROCHURE",
-      href: `/Naturoville-Wellness-Resort-Brochure.pdf`,
+      href: `/Naturoville-Brochure.pdf`,
     },
   ],
 },

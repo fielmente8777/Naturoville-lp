@@ -232,7 +232,7 @@ const WellnessPrograms: React.FC<WellnessProgramsTypes> = ({
 
               {/* DOWNLOAD BROCHURE */}
               <Link
-                href="/Naturoville-Wellness-Resort-Brochure.pdf"
+                href="/Naturoville-Brochure.pdf"
                 download
                 className="
             flex
