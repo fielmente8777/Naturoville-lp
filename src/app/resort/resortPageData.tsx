@@ -434,7 +434,7 @@ export const resortPageData = {
         subtitle: "20% OFF ON CABANAS",
         description:
           "Relax in our luxurious poolside cabanas by the heated swimming pool, complete with a poolside bar. With tropical vibes, great food, and space for group bookings or celebrations, it feels like a mini vacation within your vacation.",
-        src: ["/Restaurant2.jpg","/cabana/Copy of IMG_1973_26_11zon.jpg","/cabana/Copy of IMG_1925_25_11zon.jpg","/cabana/Copy of UJJ_5109-HDR copy_28_11zon.jpg","/cabana/Copy of IMG_1870_23_11zon.jpg","/cabana/Copy of IMG_1889_24_11zon.jpg","/cabana/Copy of UJJ_5139-HDR copy_27_11zon.jpg"],
+        src: ["/Restaurant2.jpg","/cabana/Copy of IMG_1973_26_11zon.jpg","/cabana/Copy of IMG_1925_25_11zon.jpg","/cabana/Copy of UJJ_5109-HDR copy_28_11zon.jpg","/cabana/Copy of IMG_1870_23.jpg","/cabana/Copy of IMG_1889_24.jpg","/cabana/Copy of UJJ_5139-HDR copy_27_11zon.jpg","/cabana/pool.jpg","/cabana/DJI_0914_11zon.jpg","/cabana/pool2.jpg","/cabana/pool3.jpg"],
         link: {
           label: "BOOK NOW",
           href: `tel:${contact.phoneNumber}`,

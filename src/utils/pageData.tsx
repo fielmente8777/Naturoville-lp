@@ -183,8 +183,8 @@ export const pageData = {
     cards: [
       {
         title: "What Your Stay Includes",
-        // images: ["/im.jpg"]
-        images: ["/Copy of IMG_3650.jpg"],
+        images: ["/im.jpg"],
+        // images: ["/Copy of IMG_3650.jpg"],
         list: [
           // "Welcome drink on arrival",
           // "Comfortable stay (Single/Double occupancy)",
@@ -299,12 +299,12 @@ export const pageData = {
       {
         title: "Shakti – Women’s Wellness",
         desc: "A transformative journey designed exclusively for women. This program harmonizes hormonal balance, nurtures emotional well-being, rejuvenates the skin, and reconnects each guest with her innate feminine power, grace, and radiance.",
-        src: "/core/Copy of 0H4A3529_4_11zon.jpg",
+        src: "/core/Copy of Full body immersion _11zon.jpg",
       },
       {
         title: "Geriatric Wellness (Senior Citizen Focused)",
         desc: "A personalized wellness journey for graceful ageing. With gentle therapies, balanced nutrition, and supportive practices, this program enhances mobility, digestion, sleep, and emotional ease for renewed daily comfort.",
-        src: "/core/DSC08690_11zon.jpg",
+        src: "/core/DSC08679.JPG",
       },
       {
         title: "Natural Immunization Boosting",

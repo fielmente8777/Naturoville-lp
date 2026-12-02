@@ -27,7 +27,7 @@ const WellnessPrograms: React.FC<WellnessProgramsTypes> = ({
   return (
     <Section className="flex w-full flex-col gap-8 bg-bg1 md:gap-14">
       {/* Heading */}
-      <Container className="flex w-full flex-col items-center justify-center">
+      <Container className="flex w-full flex-col items-center justify-center gap-4">
         {icon}
 
         <SectionHeadingDesc
@@ -63,7 +63,7 @@ const WellnessPrograms: React.FC<WellnessProgramsTypes> = ({
         />
 
         {/* Desktop Slider Buttons */}
-        <div className="flex items-center justify-center gap-8 max-md:hidden">
+        <div className="mt-8 flex items-center justify-center gap-8 max-md:hidden">
           <button
             className="wellness-prev flex w-8 items-center justify-center"
             type="button"

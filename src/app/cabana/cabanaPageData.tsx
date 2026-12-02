@@ -36,6 +36,12 @@ export const CabanaPageData = {
       "https://d2t379r2u8q011.cloudfront.net/naturoville/cabana/DSC01909-HDR.webp",
       "https://d2t379r2u8q011.cloudfront.net/naturoville/cabana/DSC01912-HDR.webp",
       "https://d2t379r2u8q011.cloudfront.net/naturoville/cabana/DSC01993-HDR.webp",
+      "/cabana/IMG_8463_11zon.jpeg",
+      "/cabana/Copy of DJI_0156-HDR_11zon.jpg",
+      "/cabana/Copy of UJJ_4907-HDR_11zon.jpg",
+      "/cabana/DSC01021_11zon.jpg",
+      "/cabana/Copy of DSC09599_11zon.jpg",
+      "/cabana/DJI_0958-HDR_11zon.jpg",
     ],
     links: [
       {
