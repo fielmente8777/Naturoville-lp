@@ -423,7 +423,7 @@ export const resortPageData = {
         title: "Prana",
         description:
           "Our indoor multicuisine restaurant offers Indian, Asian, Continental, and organic wellness cuisine. Surrounded by lush gardens, it’s the perfect place to enjoy wholesome meals in a beautiful natural setting.",
-        src: ["/Frame-1707.png"],
+        src: ["/Frame-1707.png","/cabana/Copy of DSC01235.jpg","/cabana/Copy of DSC01231.jpg","/cabana/IMG_8472_11zon.jpeg","/cabana/IMG_8463_11zon.jpeg"],
         link: {
           label: "BOOK NOW",
           href: `tel:${contact.phoneNumber}`,
@@ -434,7 +434,7 @@ export const resortPageData = {
         subtitle: "20% OFF ON CABANAS",
         description:
           "Relax in our luxurious poolside cabanas by the heated swimming pool, complete with a poolside bar. With tropical vibes, great food, and space for group bookings or celebrations, it feels like a mini vacation within your vacation.",
-        src: ["/Restaurant2.jpg"],
+        src: ["/Restaurant2.jpg","/cabana/Copy of IMG_1973_26_11zon.jpg","/cabana/Copy of IMG_1925_25_11zon.jpg","/cabana/Copy of UJJ_5109-HDR copy_28_11zon.jpg","/cabana/Copy of IMG_1870_23_11zon.jpg","/cabana/Copy of IMG_1889_24_11zon.jpg","/cabana/Copy of UJJ_5139-HDR copy_27_11zon.jpg"],
         link: {
           label: "BOOK NOW",
           href: `tel:${contact.phoneNumber}`,

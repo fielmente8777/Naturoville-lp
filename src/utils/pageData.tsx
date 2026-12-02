@@ -183,7 +183,8 @@ export const pageData = {
     cards: [
       {
         title: "What Your Stay Includes",
-        images: ["/im.jpg"],
+        // images: ["/im.jpg"]
+        images: ["/Copy of IMG_3650.jpg"],
         list: [
           // "Welcome drink on arrival",
           // "Comfortable stay (Single/Double occupancy)",
@@ -199,7 +200,8 @@ export const pageData = {
       {
         title: "Ayurvedic Therapies Daily ",
         subTitle: "(1 before lunch + 1 after)",
-        images: ["/fa1.jpg"],
+        // images: ["/fa1.jpg"],
+        images: ["/Copy of shirodhara_11zon.jpg"],
         list: [
           // "Twice-daily Yoga sessions and daily Meditation",
           // "Weekly workshops: Ayurveda Talk, Yoga Talk, Cooking Demo, and Aqua Yoga",
@@ -234,7 +236,8 @@ export const pageData = {
       // },
       {
         title: "Signature Wellness Experiences",
-        images: ["/fa2.jpg"],
+        // images: ["/fa2.jpg"],
+        images:["/_MG_9649_11zon.jpg"],
         list: [
           "Ayurveda Treatment & Healing Center",
           "Yoga and Meditation Pavilions",
@@ -266,52 +269,52 @@ export const pageData = {
       {
         title: "Detox & Panchakarma Therapy",
         desc: "A refined Ayurvedic cleansing ritual that removes deep-rooted toxins, rebalances the body’s natural energies, and restores clarity, vitality, and lightness from within preparing you for deeper healing and renewal.",
-        src: "/wellness/Detox-Panchakarma-Therapy.png",
+        src: "/core/Hriday Basti_3_11zon.jpg",
       },
       {
         title: "Weight Management Program",
         desc: "A premium, holistic approach to achieving a balanced and sustainable body composition. With diagnostic insights, therapeutic treatments, mindful movement, and nourishing cuisine, this program encourages transformation that feels natural and lasting.",
-        src: "/wellness/Weight-Management-Program.png",
+        src: "/core/Copy of DSC02417_11zon.jpg",
       },
       {
         title: "Diabetes Management",
         desc: "A curated wellness program designed to elevate metabolic health. Through therapeutic Ayurveda, tailored nutrition, yoga, and lifestyle refinement, this treatment supports stable blood sugar levels while restoring overall strength and vitality.",
-        src: "/wellness/Diabetes-Management.png",
+        src: "/core/DSC09099_11zon.jpg",
       },
       {
         title: "Arthritis & Pain Relief",
         desc: "Thoughtfully designed to ease chronic pain and restore effortless movement. Using healing oils, specialized therapies, and supportive strengthening practices, this program nurtures the joints and brings comfort back into everyday life.",
-        src: "/wellness/Arthritis-Pain-Relief.png",
+        src: "/core/Copy of rooksh potli (1)_5_11zon.jpg",
       },
       {
         title: "Depression & Stress Management",
         desc: "A serene, deeply restorative healing journey. Ayurveda, breathwork, yoga, and reflective practices come together to calm the mind, uplift the spirit, and re-establish inner balance and peace.",
-        src: "/wellness/Depression-Stress-Management.png",
+        src: "/core/Copy of DSC09583_1_11zon.jpg",
       },
       {
         title: "Anti-Ageing & Skin Rejuvenation",
         desc: "A luxurious rejuvenation experience that softens signs of ageing, enhances skin tone, and elevates natural glow. This program revitalizes both appearance and inner vitality for timeless, graceful beauty.",
-        src: "/wellness/Anti-Ageing-Skin-Rejuvenation.png",
+        src: "/core/Copy of DSC09271_7_11zon.jpg",
       },
       {
         title: "Shakti – Women’s Wellness",
         desc: "A transformative journey designed exclusively for women. This program harmonizes hormonal balance, nurtures emotional well-being, rejuvenates the skin, and reconnects each guest with her innate feminine power, grace, and radiance.",
-        src: "/wellness/Shakti–Women-Wellness.png",
+        src: "/core/Copy of 0H4A3529_4_11zon.jpg",
       },
       {
         title: "Geriatric Wellness (Senior Citizen Focused)",
         desc: "A personalized wellness journey for graceful ageing. With gentle therapies, balanced nutrition, and supportive practices, this program enhances mobility, digestion, sleep, and emotional ease for renewed daily comfort.",
-        src: "/wellness/im8.webp",
+        src: "/core/DSC08690_11zon.jpg",
       },
       {
         title: "Natural Immunization Boosting",
         desc: "An elegant wellness program that fortifies the body’s inherent defense system. Through detoxification, herbal medicine, and restorative daily routines, the body is strengthened, energized, and made resilient from within.",
-        src: "/wellness/im9.webp",
+        src: "/core/DSC09131_11zon.jpg",
       },
       {
         title: "Spine, Neck & Joint Care",
         desc: "A specialized therapeutic program designed to release deep-seated tension, correct postural strain, and restore natural alignment. Through targeted Ayurvedic therapies, neuromuscular relaxation, and supportive strengthening techniques, this treatment relieves chronic back, neck, and spine discomfort while rebuilding stability and ease of movement.",
-        src: "/wellness/Spine-Neck-Joint-Care.png",
+        src: "/core/Deep Tissue Massage (DTM)_2_11zon.jpeg",
       },
     ],
     links: [

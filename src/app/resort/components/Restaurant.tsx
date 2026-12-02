@@ -5,7 +5,7 @@ import {
   SectionHeadingDesc,
 } from "@/components";
 import { FlowerIcon3 } from "@/utils/icons";
-import Image from "next/image";
+import RestaurantImageSlider from "./RestaurantImageSlider";
 
 interface RestaurantProps {
   title: string;
@@ -42,18 +42,9 @@ const Restaurant = ({ title, subTitle, cards }: RestaurantProps) => {
               key={index}
             >
               <div
-                className={`md:col-span-4 items-center ${index % 2 === 0 ? "md:order-1" : "md:order-2"}`}
+                className={`md:col-span-4 min-w-0 items-center ${index % 2 === 0 ? "md:order-1" : "md:order-2"}`}
               >
-                <div className="relative w-full aspect-[4/2.2]">
-                  <Image
-                    src={card.src[0]}
-                    alt="restaurant-image"
-                    fill
-                    className="object-cover"
-                  />
-
-                  <div className="absolute inset-2 border border-white z-10 flex items-end justify-center" />
-                </div>
+                <RestaurantImageSlider images={card.src} title={card.title} />
               </div>
 
               <div
