@@ -304,7 +304,7 @@ export const pageData = {
       {
         title: "Geriatric Wellness (Senior Citizen Focused)",
         desc: "A personalized wellness journey for graceful ageing. With gentle therapies, balanced nutrition, and supportive practices, this program enhances mobility, digestion, sleep, and emotional ease for renewed daily comfort.",
-        src: "/core/DSC08679.JPG",
+        src: "/core/DSC08690_11zon.jpg",
       },
       {
         title: "Natural Immunization Boosting",
