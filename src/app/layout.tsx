@@ -157,6 +157,15 @@ export default function RootLayout({
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         {/* ms Clarity Script */}
         <Script
+          async
+          src="https://www.googletagmanager.com/gtm.js?id=GTM-W8QCRV3F"
+        ></Script>
+        <Script id="gtag" strategy="afterInteractive">
+          {` window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());`}
+        </Script>
+        <Script
           id="ms-clarity"
           strategy="afterInteractive"
           dangerouslySetInnerHTML={{
@@ -237,8 +246,7 @@ export default function RootLayout({
         </noscript>
         {/* <!-- End Google Tag Manager (noscript) --> */}
         <DataProvider>
-        
-           <SlidingText />
+          <SlidingText />
           <Header />
           {children}
           <Footer />
@@ -248,9 +256,7 @@ export default function RootLayout({
           <OfferPopup />
           <AmenitiesPopup />
           {/* <ImageGalleryPopup /> */}
-          
         </DataProvider>
-        
 
         <Script
           id="eazbot-config"
@@ -269,4 +275,3 @@ export default function RootLayout({
     </html>
   );
 }
-
