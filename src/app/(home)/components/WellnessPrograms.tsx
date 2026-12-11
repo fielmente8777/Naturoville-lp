@@ -15,8 +15,8 @@ import {
   BtnPrevIcon2,
 } from "@/utils/icons";
 import { Navigation } from "swiper/modules";
-import { contact } from "../../../../Constent";
 import Link from "next/link";
+import { useDataContext } from "@/contextApi/DataContext";
 
 const WellnessPrograms: React.FC<WellnessProgramsTypes> = ({
   title,
@@ -24,6 +24,7 @@ const WellnessPrograms: React.FC<WellnessProgramsTypes> = ({
   icon,
   cards,
 }) => {
+  const { setIsOpen } = useDataContext();
   return (
     <Section className="flex w-full flex-col gap-8 bg-bg1 md:gap-14">
       {/* Heading */}
@@ -199,15 +200,12 @@ const WellnessPrograms: React.FC<WellnessProgramsTypes> = ({
         "
             >
               {/* BOOK NOW */}
-              <Link
-                href={`https://wa.me/${contact.WhatsappNumber.replace(
-                  /\s+/g,
-                  ""
-                )}?text=Hello`}
-                target="_blank"
-                rel="noopener noreferrer"
+              <button
+                type="button"
+                onClick={() => setIsOpen(true)}
                 className="
             flex
+            cursor-pointer
             h-[40px]
             w-full
             items-center
@@ -228,7 +226,7 @@ const WellnessPrograms: React.FC<WellnessProgramsTypes> = ({
           "
               >
                 Book Now
-              </Link>
+              </button>
 
               {/* DOWNLOAD BROCHURE */}
               <Link

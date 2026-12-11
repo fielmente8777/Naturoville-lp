@@ -5,17 +5,21 @@ import DataContext from "@/contextApi/DataContext";
 import { Form1 } from "../forms";
 
 const PopForm: React.FC = () => {
-  const { isOpen, setIsOpen, setGridView } = useContext(DataContext);
+  const context = useContext(DataContext);
+  const { isOpen, setIsOpen } = context;
   useEffect(() => {
     if (isOpen) {
+      // keep page width same when scrollbar is hidden (prevents background jerk)
+      const scrollbarWidth =
+        window.innerWidth - document.documentElement.clientWidth;
+      document.body.style.paddingRight = `${scrollbarWidth}px`;
       document.body.style.overflow = "hidden";
-      setGridView(true);
     }
     return () => {
       document.body.style.overflow = "unset";
-      setGridView(false);
+      document.body.style.paddingRight = "";
     };
-  }, [isOpen, setGridView]);
+  }, [isOpen]);
   return (
     <div
       className={`fixed flex items-center justify-center bg-primary/30 z-50 ${isOpen ? "inset-0 w-screen h-screen opacity-100 scale-100" : "top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 scale-0 opacity-0"}`}
@@ -33,7 +37,17 @@ const PopForm: React.FC = () => {
         >
           <AiOutlineClose size={20} />
         </button>
-        <Form1 />
+        {/* popup-only layout state, so the page's inline forms are not affected */}
+        <DataContext.Provider
+          value={{
+            ...context,
+            gridView: true,
+            isExtended: false,
+            setIsExtended: () => {},
+          }}
+        >
+          <Form1 />
+        </DataContext.Provider>
       </div>
     </div>
   );
