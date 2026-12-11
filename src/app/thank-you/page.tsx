@@ -1,9 +1,16 @@
 import { LinkButton, SectionWithContainer } from "@/components";
 import Image from "next/image";
+import Script from "next/script";
 
 const page = () => {
   return (
     <main className="flex justify-center items-center h-dvh">
+      {/* Event snippet for Submit_Lead_Form_LP conversion page */}
+      <Script id="submit-lead-form-lp-conversion" strategy="afterInteractive">
+        {`window.dataLayer = window.dataLayer || [];
+  window.gtag = window.gtag || function(){dataLayer.push(arguments);};
+  gtag('event', 'conversion', {'send_to': 'AW-494733226/LjswCLqem_saEKqP9OsB'});`}
+      </Script>
       <SectionWithContainer>
         <div className="grid md:grid-cols-2 gap-6 items-center">
           <div className="relative max-w-96 w-full aspect-square bg-primary rounded-full">
