@@ -160,6 +160,15 @@ export default function RootLayout({
           async
           src="https://www.googletagmanager.com/gtm.js?id=GTM-W8QCRV3F"
         ></Script>
+        <Script
+          async
+          src="https://www.googletagmanager.com/gtm.js?id=G-8SHYK24RLK"
+        ></Script>
+        <Script id="gtag" strategy="afterInteractive">
+          {`window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());`}
+        </Script>
         <Script id="gtag" strategy="afterInteractive">
           {` window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
