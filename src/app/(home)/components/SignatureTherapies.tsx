@@ -14,8 +14,8 @@ import {
   BtnPrevIcon2,
   FlowerIcon3,
 } from "@/utils/icons";
-import Link from "next/link";
 import { useState } from "react";
+import { useDataContext } from "@/contextApi/DataContext";
 import { EffectCoverflow, Navigation } from "swiper/modules";
 
 const SignatureTherapies: React.FC<SignatureTherapiesTypes> = ({
@@ -27,6 +27,7 @@ const SignatureTherapies: React.FC<SignatureTherapiesTypes> = ({
   button = true,
   showDetails = true,
 }) => {
+  const { setIsOpen } = useDataContext();
   // Always work with arrays, even if cards is undefined
   const safeCards = cards ?? [];
 
@@ -175,13 +176,13 @@ const SignatureTherapies: React.FC<SignatureTherapiesTypes> = ({
         {/* contact link */}
         {links?.[0] && (
           <div className="flex justify-center">
-            <Link
-              href={links[0].href}
-              target="_blank"
-              className="transition-all rounded-lg max-md:w-full flex items-center justify-center font-medium border duration-300 ease-in-out hover:scale-x-105 active:scale-95 hover:shadow-2xl px-6 py-3 mt-4 bg-primary text-white"
+            <button
+              type="button"
+              onClick={() => setIsOpen(true)}
+              className="cursor-pointer transition-all rounded-lg max-md:w-full flex items-center justify-center font-medium border duration-300 ease-in-out hover:scale-x-105 active:scale-95 hover:shadow-2xl px-6 py-3 mt-4 bg-primary text-white"
             >
               Start Your Therapy
-            </Link>
+            </button>
           </div>
         )}
       </div>

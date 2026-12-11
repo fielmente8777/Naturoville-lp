@@ -1,11 +1,9 @@
+"use client";
 import { LuxurySuitesSectionProps } from "@/@types/types";
-import {
-  LinkButton,
-  SectionHeadingDesc,
-  SectionWithContainer,
-} from "@/components";
+import { SectionHeadingDesc, SectionWithContainer } from "@/components";
 import PopupButton from "@/components/buttons/PopupButton";
-import { FlowerIcon3 } from "@/utils/icons";
+import { useDataContext } from "@/contextApi/DataContext";
+import { ArrowUpIcons, FlowerIcon3 } from "@/utils/icons";
 import RoomImageSlider from "./RoomImageSlider";
 
 const LuxurySuitesSection: React.FC<LuxurySuitesSectionProps> = ({
@@ -13,6 +11,7 @@ const LuxurySuitesSection: React.FC<LuxurySuitesSectionProps> = ({
   subTitle,
   cards,
 }) => {
+  const { setIsOpen } = useDataContext();
   return (
     <SectionWithContainer
       sectionClassName="luxury-section"
@@ -86,12 +85,16 @@ const LuxurySuitesSection: React.FC<LuxurySuitesSectionProps> = ({
                 ))}
               </ul>
               <div className="flex max-md:flex-col gap-4 md:items-center justify-between">
-                <LinkButton
-                  label={card.cta.label}
-                  href={card.cta.href}
-                  showIcon
-                  className="w-fit bg-primary text-white rounded-full!"
-                />
+                <button
+                  type="button"
+                  onClick={() => setIsOpen(true)}
+                  className="cursor-pointer transition-all rounded-full gap-2 max-md:w-full flex items-center justify-center font-medium border duration-300 ease-in-out hover:scale-x-105 active:scale-95 hover:shadow-2xl px-6 py-3 w-fit bg-primary text-white"
+                >
+                  {card.cta.label}
+                  <span>
+                    <ArrowUpIcons />
+                  </span>
+                </button>
                 <PopupButton
                   label="All Suite Amenities"
                   className="text-primary underline underline-offset-2"
