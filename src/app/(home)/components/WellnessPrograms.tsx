@@ -162,7 +162,7 @@ const WellnessPrograms: React.FC<WellnessProgramsTypes> = ({
             >
               Wellness Packages Starting at 
               <br />
-             ₹25,000/- per night
+             ₹19,999/- per night
             </h2>
 
             {/* =================================================

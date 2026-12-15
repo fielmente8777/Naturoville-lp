@@ -325,7 +325,7 @@ export const pageData = {
     ],
     wellnessCta: {
   title: "WELLNESS PACKAGES STARTING AT",
-  price: "₹25,000/- PER NIGHT",
+  price: "₹19,999/- PER NIGHT",
   description:
     "Your journey towards complete wellness begins here.",
 

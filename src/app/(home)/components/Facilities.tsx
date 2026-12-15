@@ -2,16 +2,17 @@
 import { FacilitiesTypes } from "@/@types/types";
 import {
   Container,
-  LinkButton,
   Section,
   SectionHeadingDesc,
   SwiperCarousel,
 } from "@/components";
 import { FlowerIcon3 } from "@/utils/icons";
+import { useDataContext } from "@/contextApi/DataContext";
 import Image from "next/image";
 import { Autoplay, Navigation } from "swiper/modules";
 
 const Facilities: React.FC<FacilitiesTypes> = ({ title, cards }) => {
+  const { setIsOpen } = useDataContext();
   return (
     <Section className="facilities box-shadow">
       <span className="span"></span>
@@ -68,13 +69,13 @@ const Facilities: React.FC<FacilitiesTypes> = ({ title, cards }) => {
                       </li>
                     ))}
                   </ul>
-                  <LinkButton
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    href={card.link.href}
-                    label={card.link.label}
-                    className="bg-primary text-white"
-                  />
+                  <button
+                    type="button"
+                    onClick={() => setIsOpen(true)}
+                    className="transition-all rounded-lg gap-2 max-md:w-full flex items-center justify-center font-medium border duration-300 ease-in-out hover:scale-x-105 active:scale-95 hover:shadow-2xl px-6 py-3 bg-primary text-white cursor-pointer"
+                  >
+                    {card.link.label}
+                  </button>
                 </div>
               </div>
             )}

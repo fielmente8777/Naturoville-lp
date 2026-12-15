@@ -123,15 +123,7 @@ const Form2: React.FC<formProps> = ({
       isValid = false;
     }
 
-    if (!formData.checkIn.trim()) {
-      newErrors.checkIn = "Check-in date is required";
-      isValid = false;
-    }
-
-    if (!formData.checkOut.trim()) {
-      newErrors.checkOut = "Check-out date is required";
-      isValid = false;
-    } else if (startDate && endDate && startDate > endDate) {
+    if (startDate && endDate && startDate > endDate) {
       newErrors.checkOut = "Check-out must be after check-in";
       isValid = false;
     }

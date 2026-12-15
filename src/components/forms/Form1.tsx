@@ -148,24 +148,9 @@ const Form1 = () => {
       isValid = false;
     }
 
-    // Offer validation
-    if (!formData.wellnessOffer) {
-      newErrors.wellnessOffer = "Please select an offer";
-      isValid = false;
-    }
-
     // Date range validation
-    if (!formData.checkIn.trim() || !formData.checkOut.trim()) {
-      newErrors.dateRange = "Please select both check-in and check-out dates";
-      isValid = false;
-    } else if (startDate && endDate && startDate > endDate) {
+    if (startDate && endDate && startDate > endDate) {
       newErrors.dateRange = "Check-out must be after check-in";
-      isValid = false;
-    }
-
-    // Time validation
-    if (!formData.preferTime.trim()) {
-      newErrors.preferTime = "Preferred time is required";
       isValid = false;
     }
 
@@ -248,20 +233,20 @@ const Form1 = () => {
     {
       name: "wellnessOffer",
       type: "select",
-      placeholder: "Select Treatment*",
-      required: true,
+      placeholder: "Select Treatment",
+      required: false,
     },
     {
       name: "dateRange",
       type: "dateRange",
-      placeholder: "Check-in & Check-out Dates*",
-      required: true,
+      placeholder: "Check-in & Check-out Dates",
+      required: false,
     },
     {
       name: "preferTime",
       type: "time",
-      placeholder: "Preferred Way of Contact*",
-      required: true,
+      placeholder: "Preferred Way of Contact",
+      required: false,
     },
   ];
 
