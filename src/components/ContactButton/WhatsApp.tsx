@@ -13,7 +13,7 @@ function Whatsapp({ whatsAppNumber }: { whatsAppNumber: string }) {
   return (
     <div className={`fixed bottom-24 lg:left-3 left-4 z-20 cursor-pointer`}>
       <Link
-        href={`https://wa.me/${whatsAppNumber.replace(/\s+/g, "")}?text=Hello`}
+        href={`https://wa.me/${whatsAppNumber.replace(/\s+/g, "")}?text=${encodeURIComponent("Hi, I’m interested in booking a stay at Naturoville Wellness. Could you please share the package details?")}`}
         target="_blank"
         rel="noreferrer"
         className="w-12 h-12 rounded-full flex items-center justify-center bg-green-500 hover:bg-green-600 transition-all hover:shadow-2xl"

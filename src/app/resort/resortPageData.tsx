@@ -47,7 +47,7 @@ export const resortPageData = {
     links: [
       {
         label: "GET EXCLUSIVE OFFERS",
-        href: `https://wa.me/${contact.WhatsappNumber.replace(/\s+/g, "")}?text=Hello`,
+        href: `https://wa.me/${contact.WhatsappNumber.replace(/\s+/g, "")}?text=${encodeURIComponent("Hi, I’m interested in booking a stay at Naturoville Wellness. Could you please share the package details?")}`,
       },
     ],
   },
@@ -370,7 +370,7 @@ export const resortPageData = {
     links: [
       {
         label: "BOOK NOW",
-        href: `https://wa.me/${contact.WhatsappNumber.replace(/\s+/g, "")}?text=Hello`,
+        href: `https://wa.me/${contact.WhatsappNumber.replace(/\s+/g, "")}?text=${encodeURIComponent("Hi, I’m interested in booking a stay at Naturoville Wellness. Could you please share the package details?")}`,
       },
     ],
   },

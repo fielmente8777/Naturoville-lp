@@ -46,7 +46,7 @@ const PopForm: React.FC = () => {
             setIsExtended: () => {},
           }}
         >
-          <Form1 />
+          <Form1 hideDates />
         </DataContext.Provider>
       </div>
     </div>

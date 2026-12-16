@@ -10,7 +10,7 @@ import DataContext from "@/contextApi/DataContext";
 import "react-datepicker/dist/react-datepicker.css";
 import { countries } from "@/utils/constant";
 
-const Form1 = () => {
+const Form1 = ({ hideDates = false }: { hideDates?: boolean }) => {
   const { gridView, isExtended, setIsExtended } = useContext(DataContext);
   const formRef = useRef<HTMLDivElement | null>(null);
   const [countryCode, setCountryCode] = useState("+91");
@@ -271,7 +271,9 @@ const Form1 = () => {
         onSubmit={handleSubmit}
         className={`${!gridView ? "grid md:divide-x md:divide-[#E0E0E0]" : "flex flex-col gap-2"} grid-cols-1 ${isExtended ? "md:grid-cols-8 md:gap-y-2" : "md:grid-cols-9"}  max-md:gap-2  w-full`}
       >
-        {inputFields.map((field) => (
+        {inputFields
+          .filter((field) => !(hideDates && field.type === "dateRange"))
+          .map((field) => (
           <React.Fragment key={field.name}>
             {field.type === "tel" ? (
               <div className="md:col-span-2 w-full h-full flex flex-col bg-white">
