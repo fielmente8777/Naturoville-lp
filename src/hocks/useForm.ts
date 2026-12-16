@@ -50,15 +50,15 @@ interface FormErrors {
 }
 
 interface ApiPayload {
-  Domain: string;
-  Name: string;
+  domain: string;
+  name: string;
   email?: string;
-  Contact: string;
+  phone: string;
   check_in?: string;
   check_out?: string;
-  Description: string;
-  created_from: string;
-  source_url: string;
+  message: string;
+  source: string;
+  sourceUrl: string;
   guests?: string;
   hId?: string;
 
@@ -697,37 +697,37 @@ export const useForm = <
             transformData
               ? transformData(formData)
               : {
-                  Domain:
+                  domain:
                     contact.formDomain,
 
-                  Name:
+                  name:
                     formData.name,
 
                   email:
                     formData.email,
 
-                  Contact:
+                  phone:
                     (formData.countryCode ||
                       "") +
                     formData.phone,
 
-                  check_in:
+                  checkIn:
                     formData.checkIn,
 
-                  check_out:
+                  checkOut:
                     formData.checkOut,
 
-                  Description:
+                  message:
                     getDescription(),
 
-                  created_from:
+                  source:
                     formData.createdFrom ||
                     createdFrom,
 
-                  source_url:
+                  sourceUrl:
                     window.location.href,
 
-                  hId:
+                  hid:
                     formHid ||
                     contact.formHid ||
                     "",
@@ -739,10 +739,10 @@ export const useForm = <
 
           const { data } =
             await axios.post<{
-              Status: boolean;
+              success: boolean;
               message?: string;
             }>(
-              "https://nexon.eazotel.com/eazotel/addcontacts",
+              "https://gn.eazotel.com/api/v1/public/leads",
               payload,
               {
                 headers: {
@@ -756,7 +756,7 @@ export const useForm = <
           // SUCCESS
           // --------------------------------------------------
 
-          if (data.Status) {
+          if (data.success) {
             setSubmitSuccess(true);
 
             resetForm();

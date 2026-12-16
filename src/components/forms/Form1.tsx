@@ -169,16 +169,16 @@ const Form1 = ({ hideDates = false }: { hideDates?: boolean }) => {
 
     try {
       const { data } = await axios.post(
-        "https://nexon.eazotel.com/eazotel/addcontacts",
+        "https://gn.eazotel.com/api/v1/public/leads",
         {
-          Domain: contact.formDomain,
+          domain: contact.formDomain,
           email: formData.email,
-          Name: formData.name,
-          Contact: formData.phone,
-          check_in: formData.checkIn,
-          check_out: formData.checkOut,
-          Description: `Offer: ${formData.wellnessOffer}, Check-in: ${formData.checkIn}, Check-out: ${formData.checkOut}, Preferred Way to contact: ${formData.preferTime}`,
-          created_from: "landing_page",
+          name: formData.name,
+          phone: formData.phone,
+          checkIn: formData.checkIn,
+          checkOut: formData.checkOut,
+          message: `Offer: ${formData.wellnessOffer}, Check-in: ${formData.checkIn}, Check-out: ${formData.checkOut}, Preferred Way to contact: ${formData.preferTime}`,
+          source: "landing_page",
         },
         {
           headers: {
@@ -187,7 +187,7 @@ const Form1 = ({ hideDates = false }: { hideDates?: boolean }) => {
         }
       );
 
-      if (data.Status) {
+      if (data.success) {
         setFormData({
           name: "",
           email: "",
