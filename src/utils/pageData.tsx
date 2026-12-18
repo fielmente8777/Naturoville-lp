@@ -261,9 +261,9 @@ export const pageData = {
     ],
   },
   wellnessPrograms: {
-    title: "Explore Our Wellness Programs",
+    title: "Experience Luxury, Ayurveda & Wellness Retreats in Rishikesh",
     description:
-      "We offer Wellness Programs in 2, 3, 7, 14, 21, and 28-night packages.",
+      "Discover personalised Ayurveda, Panchakarma, yoga and holistic wellness programmes with premium accommodation.",
     icon: <FlowerIcon3 />,
     cards: [
       {
