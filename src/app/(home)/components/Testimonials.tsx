@@ -15,7 +15,7 @@ const ReviewCard: React.FC<ReviewCardProps> = ({ author, review }) => {
   const canExpand = text.length > 250;
 
   return (
-    <article className="group flex h-full flex-col rounded-2xl border border-secondary/25 bg-[#064033] p-6 text-bg1 shadow-xl transition-all duration-300 ease-out hover:-translate-y-1 hover:border-secondary/70 hover:shadow-2xl focus-within:border-secondary/70 sm:p-7">
+    <article className="group flex h-full flex-col rounded-2xl border border-bg2/25 bg-[#064033] p-6 text-bg1 shadow-xl transition-all duration-300 ease-out hover:-translate-y-1 hover:border-bg2/70 hover:shadow-2xl focus-within:border-bg2/70 sm:p-7">
       <div
         className="mb-4 flex items-center gap-1 [&_path]:fill-secondary"
         aria-label="5 out of 5 stars"
@@ -40,13 +40,13 @@ const ReviewCard: React.FC<ReviewCardProps> = ({ author, review }) => {
             type="button"
             onClick={() => setExpanded((current) => !current)}
             aria-expanded={expanded}
-            className="mt-2 self-start text-sm font-semibold text-secondary underline-offset-4 transition-colors hover:text-bg1 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-secondary"
+            className="mt-2 self-start text-sm font-semibold text-bg2 underline-offset-4 transition-colors hover:text-bg1 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-bg2"
           >
             {expanded ? "Read less" : "Read more"}
           </button>
         )}
       </div>
-      <div className="mt-6 border-t border-secondary/25 pt-4">
+      <div className="mt-6 border-t border-bg2/25 pt-4">
         <p className="font-serif text-lg text-bg1">{author}</p>
       </div>
     </article>
@@ -70,7 +70,7 @@ const Testimonials: React.FC<TestimonialsTypes> = ({
     <SectionWithContainer sectionClassName="bg-primary">
       <div className="w-full">
         <div className="mb-6 flex flex-col items-center text-center md:mb-8">
-          <p className="text-xs font-medium uppercase tracking-[0.24em] text-secondary md:text-sm">
+          <p className="text-xs font-medium uppercase tracking-[0.24em] text-bg2 md:text-sm">
             {tagline}
           </p>
           <h2 className="mt-3 font-serif text-2xl uppercase tracking-wide text-bg1 md:text-5xl lg:text-6xl">
@@ -105,12 +105,12 @@ const Testimonials: React.FC<TestimonialsTypes> = ({
         />
 
         {reviews.length > 0 && (
-          <div className="mt-8 flex items-center justify-center gap-6 text-secondary">
+          <div className="mt-8 flex items-center justify-center gap-6 text-bg2">
             <button
               type="button"
               onClick={() => swiper?.slidePrev()}
               aria-label="Previous review"
-              className="flex h-11 w-11 items-center justify-center rounded-full border border-secondary/50 text-2xl transition-colors hover:bg-secondary hover:text-primary"
+              className="flex h-11 w-11 items-center justify-center rounded-full border border-bg2/50 text-2xl transition-colors hover:bg-bg2 hover:text-primary"
             >
               ‹
             </button>
@@ -121,7 +121,7 @@ const Testimonials: React.FC<TestimonialsTypes> = ({
               type="button"
               onClick={() => swiper?.slideNext()}
               aria-label="Next review"
-              className="flex h-11 w-11 items-center justify-center rounded-full border border-secondary/50 text-2xl transition-colors hover:bg-secondary hover:text-primary"
+              className="flex h-11 w-11 items-center justify-center rounded-full border border-bg2/50 text-2xl transition-colors hover:bg-bg2 hover:text-primary"
             >
               ›
             </button>
