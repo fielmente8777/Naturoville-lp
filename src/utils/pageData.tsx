@@ -237,7 +237,7 @@ export const pageData = {
       {
         title: "Signature Wellness Experiences",
         // images: ["/fa2.jpg"],
-        images:["/_MG_9649_11zon.jpg"],
+        images: ["/_MG_9649_11zon.jpg"],
         list: [
           "Ayurveda Treatment & Healing Center",
           "Yoga and Meditation Pavilions",
@@ -324,18 +324,17 @@ export const pageData = {
       },
     ],
     wellnessCta: {
-  title: "WELLNESS PACKAGES STARTING AT",
-  price: "₹19,999/- PER NIGHT",
-  description:
-    "Your journey towards complete wellness begins here.",
+      title: "WELLNESS PACKAGES STARTING AT",
+      price: "₹19,999/- PER NIGHT",
+      description: "Your journey towards complete wellness begins here.",
 
-  links: [
-    {
-      label: "DOWNLOAD BROCHURE",
-      href: `/Naturoville-Brochure.pdf`,
+      links: [
+        {
+          label: "DOWNLOAD BROCHURE",
+          href: `/Naturoville-Brochure.pdf`,
+        },
+      ],
     },
-  ],
-},
   },
   accommodation: {
     title: "Accommodation",
@@ -429,6 +428,22 @@ export const pageData = {
         review:
           "An absolutely wonderful experience at Naturoville Wellness Resort! 🌿✨\n\nFrom the beautiful and peaceful surroundings to the warm hospitality and excellent service, everything made our stay truly special. The resort offers a perfect combination of luxury, relaxation, wellness, and comfort.\n\nThe staff is courteous, attentive, and welcoming, making guests feel genuinely valued. A perfect destination to unwind, rejuvenate, and escape from the hustle and bustle of everyday life.\n\nThank you to the entire Naturoville team for making our stay so memorable. Highly recommended for anyone looking for a premium wellness experience. Looking forward to visiting again soon! 💗\n\n",
       },
+      {
+        author: "Sunita Modi",
+        review: "The experience was excellent and quiet refreshing.Dr Tajinderji so humble and always available and guided in all aspects in great way .He very carefully looked into all my health problems and adviced all the things which I need to follow and even explain everything in detail.The yoga teacher was excellent and considerate and very cooperative.He taught yoga with great efforts.The auryavda services very satisfying and relaxing and the staff of the same were too cooperative and took excellent care of guest .The environment was relaxing and peaceful and got rejuvenated and felt relaxed.Special mention about the food.ait was too delicious 😋.I never ever thought that diet and satvic food can be so damn tasty loved it .The staff were very helpful and kind and service provided was excellent.The staff and team needs to applauded for all their efforts they do for guests with all heart and soul . Meditation sessions were too good. Thanks to team and management for such wonderful experience and looking forward to visit again 🙏🙏",
+      },
+      {
+        author: "Manoj Mittal",
+        review: "We stayed at the Naturoville Wellness Centre from Aug. 02–08, 2026, and our stay was absolutely fantastic! The rooms were incredibly clean by RAMLAL(He is a nice and very humbal man), comfortable, and well-furnished. We loved how naturally green and beautifully maintained the entire property is—it makes for such a relaxing atmosphere.The entire experience was extremely relaxing and rejuvenating. The massages were very soothing and left me feeling refreshed and light. Dr. Archna was highly knowledgeable and provided valuable guidance throughout my stay. The guided meditation session with Vipin was calming and insightful. Neelam, masseuse made the therapy sessions truly enjoyable. Special thanks to On top of that, the food was awesomeRam from the restaurant for his humble and courteous service. Overall, it was a peaceful wellness retreat that I would happily recommend.Our overall experience was amazing, and we would definitely love to come back again. Highly recommended!",
+      },
+      {
+        author: "Fabiola Orozco",
+        review: "If you are looking for a peaceful and rejuvenating experience this is the right place. They have the best ayurvedic center and everything it is so so rejuvenating and uplifting for your 3 bodies.\n\nThe staff is so polite and kind, i loved my stay here.\n\nI reccommend booking a package; you get daily asana yoga and meditation, good food and the pool helps you to hit the daily cardio.\n\nI was a lovely experience! I left feeling younger, healthier and happier!\n\nAnd the staff can help you arrange any outside activity as well!",
+      },
+      {
+        author: "Sidhanth Solanki",
+        review: "The property is serene and away from the chaos of the city. The staff particularly very helpful especially, Sanjay, Rishab and Riya. These people made the logistics of our retreat very effortless. The staff is very kind and always wanting to help.\n\nSpecial thanks to Mr Manjit, he was one of our pillar who made our retreat happen. He was a ball of just positive energy and made everything happened for all of us he was very proactive and reached out to us if we needed any help.\n\nOverall 10/10 experience",
+      },
     ],
     // description: "Appreciation From Our Guests!",
     // cards: [
@@ -471,13 +486,9 @@ export const pageData = {
       href: `tel:${contact.phoneNumber}`,
     },
   },
-slidingTitle: {
-    items: [
-      "Enjoy Exclusive Monsoon Wellness Offers & Escape into Nature",
-    ],
+  slidingTitle: {
+    items: ["Enjoy Exclusive Monsoon Wellness Offers & Escape into Nature"],
   },
-  
-
 };
 
 export const footerLinks = {
