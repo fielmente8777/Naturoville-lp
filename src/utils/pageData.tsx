@@ -411,22 +411,22 @@ export const pageData = {
       {
         author: "Lakshita Dhaila",
         review:
-          "We had a wonderful and rejuvenating experience at Naturoville Wellness Resort. The atmosphere was peaceful, the hospitality was excellent, and the staff was very courteous and welcoming. A perfect place to relax, refresh, and spend quality time. Truly a memorable stay. Highly recommended! Looking forward to visiting again. 🌿✨\n\n",
+          "We had a wonderful and rejuvenating experience at Naturoville Wellness Resort. The atmosphere was peaceful, the hospitality was excellent, and the staff was very courteous and welcoming. A perfect place to relax, refresh, and spend quality time. Truly a memorable stay. Highly recommended! Looking forward to visiting again. 🌿✨",
       },
       {
         author: "Asheesh Wadhera",
         review:
-          "Excellent Resort if someone is looking for peace and tranquility with birds chirping sounds and lush green lawns, magnificent and clean swimming pool, excellent Ayurveda Massage Therapies and awesome food to pamper oneself. The quietness of the place and close proximity to nature and many trees around stole my heart. The rooms are good and spacious with all amenities and luxurious. Overall give Excellent rating and is a must visit place for everyone. Cabanas and bar by the pool is an awesome relaxation place.\n\n",
+          "Excellent Resort if someone is looking for peace and tranquility with birds chirping sounds and lush green lawns, magnificent and clean swimming pool, excellent Ayurveda Massage Therapies and awesome food to pamper oneself. The quietness of the place and close proximity to nature and many trees around stole my heart. The rooms are good and spacious with all amenities and luxurious. Overall give Excellent rating and is a must visit place for everyone. Cabanas and bar by the pool is an awesome relaxation place.``",
       },
       {
         author: "Deepak Sammal",
         review:
-          "Naturoville Wellness Resort is truly an exceptional destination for luxury, relaxation, and rejuvenation. The serene atmosphere, beautiful surroundings, and thoughtfully designed hospitality make the entire experience truly special.\n\nWhat impressed me the most was the warmth, professionalism, and attention to detail shown by the team. Every moment felt peaceful, comfortable, and memorable.\n\nA perfect place to disconnect from daily stress and reconnect with yourself. Truly a wonderful experience and a resort worth visiting again and again.\n\nHeartfelt thanks to the entire Naturoville team for their outstanding hospitality. Highly recommended! 🌿✨\n\n",
+          "Naturoville Wellness Resort is truly an exceptional destination for luxury, relaxation, and rejuvenation. The serene atmosphere, beautiful surroundings, and thoughtfully designed hospitality make the entire experience truly special.\nWhat impressed me the most was the warmth, professionalism, and attention to detail shown by the team. Every moment felt peaceful, comfortable, and memorable.\nA perfect place to disconnect from daily stress and reconnect with yourself. Truly a wonderful experience and a resort worth visiting again and again.\nHeartfelt thanks to the entire Naturoville team for their outstanding hospitality. Highly recommended! 🌿✨",
       },
       {
         author: "Shubham Bajaj",
         review:
-          "An absolutely wonderful experience at Naturoville Wellness Resort! 🌿✨\n\nFrom the beautiful and peaceful surroundings to the warm hospitality and excellent service, everything made our stay truly special. The resort offers a perfect combination of luxury, relaxation, wellness, and comfort.\n\nThe staff is courteous, attentive, and welcoming, making guests feel genuinely valued. A perfect destination to unwind, rejuvenate, and escape from the hustle and bustle of everyday life.\n\nThank you to the entire Naturoville team for making our stay so memorable. Highly recommended for anyone looking for a premium wellness experience. Looking forward to visiting again soon! 💗\n\n",
+          "An absolutely wonderful experience at Naturoville Wellness Resort! 🌿✨\nFrom the beautiful and peaceful surroundings to the warm hospitality and excellent service, everything made our stay truly special. The resort offers a perfect combination of luxury, relaxation, wellness, and comfort.\nThe staff is courteous, attentive, and welcoming, making guests feel genuinely valued. A perfect destination to unwind, rejuvenate, and escape from the hustle and bustle of everyday life.\nThank you to the entire Naturoville team for making our stay so memorable. Highly recommended for anyone looking for a premium wellness experience. Looking forward to visiting again soon! 💗",
       },
       {
         author: "Sunita Modi",
@@ -438,11 +438,11 @@ export const pageData = {
       },
       {
         author: "Fabiola Orozco",
-        review: "If you are looking for a peaceful and rejuvenating experience this is the right place. They have the best ayurvedic center and everything it is so so rejuvenating and uplifting for your 3 bodies.\n\nThe staff is so polite and kind, i loved my stay here.\n\nI reccommend booking a package; you get daily asana yoga and meditation, good food and the pool helps you to hit the daily cardio.\n\nI was a lovely experience! I left feeling younger, healthier and happier!\n\nAnd the staff can help you arrange any outside activity as well!",
+        review: "If you are looking for a peaceful and rejuvenating experience this is the right place. They have the best ayurvedic center and everything it is so so rejuvenating and uplifting for your 3 bodies.\nThe staff is so polite and kind, i loved my stay here.\nI reccommend booking a package; you get daily asana yoga and meditation, good food and the pool helps you to hit the daily cardio.\nI was a lovely experience! I left feeling younger, healthier and happier!\nAnd the staff can help you arrange any outside activity as well!",
       },
       {
         author: "Sidhanth Solanki",
-        review: "The property is serene and away from the chaos of the city. The staff particularly very helpful especially, Sanjay, Rishab and Riya. These people made the logistics of our retreat very effortless. The staff is very kind and always wanting to help.\n\nSpecial thanks to Mr Manjit, he was one of our pillar who made our retreat happen. He was a ball of just positive energy and made everything happened for all of us he was very proactive and reached out to us if we needed any help.\n\nOverall 10/10 experience",
+        review: "The property is serene and away from the chaos of the city. The staff particularly very helpful especially, Sanjay, Rishab and Riya. These people made the logistics of our retreat very effortless. The staff is very kind and always wanting to help.\nSpecial thanks to Mr Manjit, he was one of our pillar who made our retreat happen. He was a ball of just positive energy and made everything happened for all of us he was very proactive and reached out to us if we needed any help.\nOverall 10/10 experience",
       },
     ],
     // description: "Appreciation From Our Guests!",
