@@ -400,17 +400,34 @@ export const pageData = {
     ],
   },
   testimonials: {
-    title: "Real Stays. Real Stories. Real Reviews",
-    review: [
+    tagline: "Verified Guest Reviews",
+    title: "Stories From The Stay",
+    subtitle: "Moments cherished at Naturoville",
+    reviews: [
       {
-        videoSrc:
-          "https://d2t379r2u8q011.cloudfront.net/naturoville/With-warmth-and-gratitude.mp4",
-        thumbnail: "/With-warmth-and-gratitude.png",
+        author: "Tripti Mall",
+        review:
+          "This was my 2nd time here in Naturoville, and I must say they keep raising the bar higher. My therapists Neelam ji & Sangita ji were amazing. The massages and treatments were out of the world. They knew the tension areas without me telling them and ensured all knots are gone. Highly recommend their Potli massage, oil bath and Abhyanga. The food here, along with being tasty, is super healthy. They curate everything healthy tailor made to your body's requirements. Special mention – Ram ji. Dr. Tejinder is patient and ensures everything is covered in the consultation and treatment. The housekeeping staff is prompt and overall the experience was great. I would come here again :)",
       },
       {
-        videoSrc:
-          "https://d2t379r2u8q011.cloudfront.net/naturoville/NV.mp4",
-        thumbnail: "/NV.png",
+        author: "Lakshita Dhaila",
+        review:
+          "We had a wonderful and rejuvenating experience at Naturoville Wellness Resort. The atmosphere was peaceful, the hospitality was excellent, and the staff was very courteous and welcoming. A perfect place to relax, refresh, and spend quality time. Truly a memorable stay. Highly recommended! Looking forward to visiting again. 🌿✨\n\n",
+      },
+      {
+        author: "Asheesh Wadhera",
+        review:
+          "Excellent Resort if someone is looking for peace and tranquility with birds chirping sounds and lush green lawns, magnificent and clean swimming pool, excellent Ayurveda Massage Therapies and awesome food to pamper oneself. The quietness of the place and close proximity to nature and many trees around stole my heart. The rooms are good and spacious with all amenities and luxurious. Overall give Excellent rating and is a must visit place for everyone. Cabanas and bar by the pool is an awesome relaxation place.\n\n",
+      },
+      {
+        author: "Deepak Sammal",
+        review:
+          "Naturoville Wellness Resort is truly an exceptional destination for luxury, relaxation, and rejuvenation. The serene atmosphere, beautiful surroundings, and thoughtfully designed hospitality make the entire experience truly special.\n\nWhat impressed me the most was the warmth, professionalism, and attention to detail shown by the team. Every moment felt peaceful, comfortable, and memorable.\n\nA perfect place to disconnect from daily stress and reconnect with yourself. Truly a wonderful experience and a resort worth visiting again and again.\n\nHeartfelt thanks to the entire Naturoville team for their outstanding hospitality. Highly recommended! 🌿✨\n\n",
+      },
+      {
+        author: "Shubham Bajaj",
+        review:
+          "An absolutely wonderful experience at Naturoville Wellness Resort! 🌿✨\n\nFrom the beautiful and peaceful surroundings to the warm hospitality and excellent service, everything made our stay truly special. The resort offers a perfect combination of luxury, relaxation, wellness, and comfort.\n\nThe staff is courteous, attentive, and welcoming, making guests feel genuinely valued. A perfect destination to unwind, rejuvenate, and escape from the hustle and bustle of everyday life.\n\nThank you to the entire Naturoville team for making our stay so memorable. Highly recommended for anyone looking for a premium wellness experience. Looking forward to visiting again soon! 💗\n\n",
       },
     ],
     // description: "Appreciation From Our Guests!",

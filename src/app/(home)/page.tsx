@@ -5,6 +5,7 @@ import {
   Accommodation,
   Facilities,
   SignatureTherapies,
+  Testimonials,
   WellnessPrograms,
 } from "./components";
 import LuxurySuitesSection from "../resort/components/LuxurySuitesSection";
@@ -32,7 +33,9 @@ export default function Home() {
       <SignatureTherapies {...pageData?.signatureTherapies} />
       {/* <Accommodation {...pageData.accommodation} /> */}
       {/* <Testimonials {...pageData.testimonials} /> */}
+      
       <LuxurySuitesSection {...resortPageData?.luxurySuites} />
+      <Testimonials {...pageData.testimonials} />
 
       <Section className="bg-dark lg:!py-8 !py-4">
         <Container>

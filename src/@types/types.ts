@@ -85,15 +85,13 @@ export interface AccommodationTypes {
 }
 
 export interface TestimonialsTypes {
+  tagline: string;
   title: string;
+  subtitle: string;
   description?: string;
-  cards?: {
+  reviews: {
     author: string;
     review: string;
-  }[];
-  review: {
-    videoSrc: string;
-    thumbnail: string;
   }[];
 }
 
