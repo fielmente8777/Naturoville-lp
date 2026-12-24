@@ -21,7 +21,7 @@ export default function Home() {
       {/* <SlidingTitle items= {pageData.slidingTitle.items}/> */}
       <Section className="bg-bg2 lg:!py-8 !py-4">
         <Container>
-          <div className="md:border md:border-primary max-md:[&_form>div]:border max-md:[&_form>div]:border-primary/40">
+          <div className="[&_form>div]:ring-1 [&_form>div]:ring-[#E3DCC0]">
             <Form1 />
           </div>
         </Container>
@@ -39,7 +39,7 @@ export default function Home() {
 
       <Section className="bg-bg2 lg:!py-8 !py-4">
         <Container>
-          <div className="md:border md:border-primary max-md:[&_form>div]:border max-md:[&_form>div]:border-primary/40">
+          <div className="[&_form>div]:ring-1 [&_form>div]:ring-[#E3DCC0]">
             <Form1 />
           </div>
         </Container>

@@ -11,7 +11,10 @@ import "react-datepicker/dist/react-datepicker.css";
 import { countries } from "@/utils/constant";
 
 const Form1 = ({ hideDates = false }: { hideDates?: boolean }) => {
-  const { gridView, isExtended, setIsExtended } = useContext(DataContext);
+  const { gridView } = useContext(DataContext);
+  // local state, so each form on the page expands on its own
+  const [isExpanded, setIsExpanded] = useState(false);
+  const isExtended = isExpanded && !gridView;
   const formRef = useRef<HTMLDivElement | null>(null);
   const [countryCode, setCountryCode] = useState("+91");
   const [isSubmitting, setIsSubmitting] = useState(false);
@@ -266,7 +269,7 @@ const Form1 = ({ hideDates = false }: { hideDates?: boolean }) => {
       <form
         onClick={(e) => {
           e.stopPropagation();
-          setIsExtended(true);
+          setIsExpanded(true);
         }}
         onSubmit={handleSubmit}
         className={`${!gridView ? "grid md:divide-x md:divide-[#E0E0E0]" : "flex flex-col gap-2"} grid-cols-1 ${isExtended ? "md:grid-cols-8 md:gap-y-2" : "md:grid-cols-9"}  max-md:gap-2  w-full`}
