@@ -21,9 +21,11 @@ export default function Home() {
       <Banner {...pageData.bannerData} />
       {/* <OfferSlider /> */}
       {/* <SlidingTitle items= {pageData.slidingTitle.items}/> */}
-      <Section className="bg-dark lg:!py-8 !py-4">
+      <Section className="bg-bg2 lg:!py-8 !py-4">
         <Container>
-          <Form1 />
+          <div className="md:border md:border-primary max-md:[&_form>div]:border max-md:[&_form>div]:border-primary/40">
+            <Form1 />
+          </div>
         </Container>
       </Section>
       {/* <EscapeCard {...pageData.vacationData}/> */}
@@ -37,9 +39,11 @@ export default function Home() {
       <LuxurySuitesSection {...resortPageData?.luxurySuites} />
       <Testimonials {...pageData.testimonials} />
 
-      <Section className="bg-dark lg:!py-8 !py-4">
+      <Section className="bg-bg2 lg:!py-8 !py-4">
         <Container>
-          <Form1 />
+          <div className="md:border md:border-primary max-md:[&_form>div]:border max-md:[&_form>div]:border-primary/40">
+            <Form1 />
+          </div>
         </Container>
       </Section>
     </main>

@@ -30,7 +30,7 @@ const PopForm: React.FC = () => {
         }
       }}
     >
-      <div className="max-w-sm shadow-2xl rounded-lg w-full relative bg-dark p-4 max-md:mx-4">
+      <div className="max-w-sm shadow-2xl rounded-lg w-full relative bg-bg2 p-4 [&_form>div]:border [&_form>div]:border-primary/40 max-md:mx-4">
         <button
           onClick={() => setIsOpen(false)}
           className="absolute -top-16 bg-white right-4 z-20 cursor-pointer text-black p-2 rounded-full aspect-square hover:bg-secondary"

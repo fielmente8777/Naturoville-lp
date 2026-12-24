@@ -468,7 +468,7 @@ const Form1 = ({ hideDates = false }: { hideDates?: boolean }) => {
         <button
           type="submit"
           disabled={isSubmitting}
-          className={`py-3 ${isExtended ? "md:col-span-2" : "md:col-span-1"} px-6 bg-primary text-white uppercase font-medium hover:bg-secondary transition-colors ${
+          className={`py-3 ${isExtended ? "md:col-span-2" : "md:col-span-1"} px-6 md:max-lg:px-1 bg-primary text-white uppercase font-medium hover:bg-dark transition-colors ${
             isSubmitting ? "opacity-70 cursor-not-allowed" : ""
           }`}
         >

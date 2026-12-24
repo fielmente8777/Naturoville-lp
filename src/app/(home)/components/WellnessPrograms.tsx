@@ -28,40 +28,74 @@ const WellnessPrograms: React.FC<WellnessProgramsTypes> = ({
   return (
     <Section className="flex w-full flex-col gap-8 bg-bg1 md:gap-14">
       {/* Heading */}
-      <Container className="flex w-full flex-col items-center justify-center">
+      <Container className="flex w-full flex-col items-center justify-center gap-4 md:gap-6">
         {icon}
 
         <SectionHeadingDesc
           title={title}
           description={description}
           textcenter
+          titleClassName="whitespace-pre-line max-md:text-[min(1.25rem,4.8vw)] md:max-lg:!text-[1.875rem]"
         />
       </Container>
 
       {/* Wellness Programs Slider */}
       <div className="relative ml-auto w-full max-w-[1410px] max-md:px-5">
-        <SwiperCarousel
-          data={cards}
-          className="w-full"
-          slidesPerView={1}
-          spaceBetween={24}
-          breakpoints={{
-            640: {
-              slidesPerView: 2,
-              spaceBetween: 24,
-            },
-            1024: {
-              slidesPerView: 2.25,
-              spaceBetween: 24,
-            },
-          }}
-          modules={[Navigation]}
-          navigation={{
-            nextEl: ".wellness-next",
-            prevEl: ".wellness-prev",
-          }}
-          renderSlide={(card) => <WellnesCard {...card} />}
-        />
+        <div className="relative">
+          <SwiperCarousel
+            data={cards}
+            className="w-full"
+            slidesPerView={1}
+            spaceBetween={24}
+            breakpoints={{
+              640: {
+                slidesPerView: 2,
+                spaceBetween: 24,
+              },
+              1024: {
+                slidesPerView: 2.25,
+                spaceBetween: 24,
+              },
+            }}
+            modules={[Navigation]}
+            navigation={{
+              nextEl: ".wellness-next",
+              prevEl: ".wellness-prev",
+            }}
+            renderSlide={(card) => <WellnesCard {...card} />}
+          />
+
+          {/* Mobile Previous Button */}
+          <button
+            className="wellness-prev box-shadow absolute -left-5 top-[35%] z-10 flex aspect-square w-10 -translate-y-[35%] items-center justify-center rounded-full bg-white px-4 md:hidden"
+            type="button"
+          >
+            <BtnPrevIcon2 />
+          </button>
+
+          {/* Mobile Next Button */}
+          <button
+            className="wellness-next box-shadow absolute -right-5 top-[35%] z-10 flex aspect-square w-10 -translate-y-[35%] items-center justify-center rounded-full bg-white px-4 md:hidden"
+            type="button"
+          >
+            <BtnNextIcon2 />
+          </button>
+        </div>
+
+        {/* Packages text + CTA */}
+        <div className="my-8 flex flex-col items-center justify-center gap-5 text-center md:my-10">
+          <p className="text-base text-primary md:text-xl">
+            We offer Wellness Programs in 2, 3, 7, 14, 21, and 28-night
+            packages.
+          </p>
+          <button
+            type="button"
+            onClick={() => setIsOpen(true)}
+            className="flex cursor-pointer items-center justify-center rounded-lg border bg-primary px-6 py-3 font-medium text-white transition-all duration-300 ease-in-out hover:scale-x-105 hover:shadow-2xl active:scale-95"
+          >
+            Explore Wellness Packages
+          </button>
+        </div>
 
         {/* Desktop Slider Buttons */}
         <div className="flex items-center justify-center gap-8 max-md:hidden">
@@ -79,22 +113,6 @@ const WellnessPrograms: React.FC<WellnessProgramsTypes> = ({
             <BtnNextIcon />
           </button>
         </div>
-
-        {/* Mobile Previous Button */}
-        <button
-          className="wellness-prev box-shadow absolute left-0 top-[35%] z-10 flex aspect-square w-10 -translate-y-[35%] items-center justify-center rounded-full bg-white px-4 md:hidden"
-          type="button"
-        >
-          <BtnPrevIcon2 />
-        </button>
-
-        {/* Mobile Next Button */}
-        <button
-          className="wellness-next box-shadow absolute right-0 top-[35%] z-10 flex aspect-square w-10 -translate-y-[35%] items-center justify-center rounded-full bg-white px-4 md:hidden"
-          type="button"
-        >
-          <BtnNextIcon2 />
-        </button>
       </div>
 
       {/* WELLNESS CTA */}

@@ -261,7 +261,7 @@ export const pageData = {
     ],
   },
   wellnessPrograms: {
-    title: "Experience Luxury, Ayurveda & Wellness Retreats in Rishikesh",
+    title: "Experience Luxury, Ayurveda & Wellness\nRetreats in Rishikesh",
     description:
       "Discover personalised Ayurveda, Panchakarma, yoga and holistic wellness programmes with premium accommodation.",
     icon: <FlowerIcon3 />,
@@ -416,7 +416,7 @@ export const pageData = {
       {
         author: "Asheesh Wadhera",
         review:
-          "Excellent Resort if someone is looking for peace and tranquility with birds chirping sounds and lush green lawns, magnificent and clean swimming pool, excellent Ayurveda Massage Therapies and awesome food to pamper oneself. The quietness of the place and close proximity to nature and many trees around stole my heart. The rooms are good and spacious with all amenities and luxurious. Overall give Excellent rating and is a must visit place for everyone. Cabanas and bar by the pool is an awesome relaxation place.``",
+          "Excellent Resort if someone is looking for peace and tranquility with birds chirping sounds and lush green lawns, magnificent and clean swimming pool, excellent Ayurveda Massage Therapies and awesome food to pamper oneself. The quietness of the place and close proximity to nature and many trees around stole my heart. The rooms are good and spacious with all amenities and luxurious. Overall give Excellent rating and is a must visit place for everyone. Cabanas and bar by the pool is an awesome relaxation place.",
       },
       {
         author: "Deepak Sammal",
